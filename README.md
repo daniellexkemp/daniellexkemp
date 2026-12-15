@@ -27,8 +27,6 @@ I'm a **Senior Informatics Student** at **Indiana University Indianapolis** purs
 
 ---
 
----
-
 ### 🧪 UX Research Methods
 
 <p align="left">
