@@ -17,6 +17,16 @@
   </a>
 </p>
 
+
+
+
+I'm a **Senior Informatics Student** at **Indiana University Indianapolis** pursuing an accelerated B.S./M.S. pathway into the **Master of Science in Human-Computer Interaction** focused on **UX Research** — understanding how people actually think, struggle, and make decisions, then using that insight to shape products worth using. I pair qualitative research with just enough technical fluency to work closely with engineering teams and prototype ideas myself.
+
+- 🔭 **Currently focused on:** Qualitative research, usability testing, and translating user insight into design decisions.
+- 🌱 **Learning & Research Goals:** Pursuing a Master's in Human-Computer Interaction; deepening my practice in mixed-methods research and research operations.
+
+---
+
 ---
 
 ### 🧪 UX Research Methods
@@ -191,6 +201,24 @@
 
 </details>
 ---
+### 📌 Featured Projects
 
+#### 📱 **TownHappening** | *UX Research & Mobile App*
+A mobile event discovery platform designed to centralize local announcements.
+* **Research:** Conducted qualitative interviews to uncover discovery pain points around local events, synthesized findings into user personas, and ran iterative low-to-high fidelity prototype testing focused on privacy and accessibility.
+* **Key Insight:** Users disengaged from event discovery when location context wasn't dynamic — this shaped the final IA and interaction model.
+* **Build:** Flutter & Dart, with dynamic location switching, real-time filtering, and native sharing.
+
+#### 🎬 **SeatSphere** | *Movie Ticket Booking System*
+A full-stack cinema management platform exploring accessibility-first seat selection.
+* **Research:** Mapped ADA accessibility requirements into the booking flow and evaluated seat-selection usability against real-time availability constraints.
+* **Build:** Java Spring Boot, Node.js/Express, and MySQL, with role-based access control, automated QR ticketing, and live sync between booking and admin dashboards.
+
+#### 🎟️ **ENTRA** | *Card-Based Ticket Booking Interface*
+An HCI-driven ticketing prototype evaluated through heuristic analysis and usability testing.
+* **Research:** Ran heuristic evaluations and usability tests to diagnose seating visibility, checkout clarity, and trust-signal gaps in card-based booking UIs.
+* **Outcome:** Iterated interface designs that improved perceived trust and reduced checkout confusion in testing sessions.
+
+---
 
 
